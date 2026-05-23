@@ -1,0 +1,6 @@
+{
+  "labels": ["not-forced"],
+  "force": {
+    "labels": ["forced"]
+  }
+}
